@@ -4,6 +4,7 @@ Here is what this project will teach.
 
 - Java Interfaces that participate in this config
 
+![Config highlevel] (https://github.com/reagul/Artifacts/blob/master/AACDSI.png)
 ```
 - SpringServletContainerInitializer
    + WebApplicationInitializer 
